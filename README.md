@@ -9,3 +9,9 @@ Product, workshop and logo images are referenced directly from the existing webs
 The hero image is a temporary manufacturer photograph of the Seaward PrimeTest 250+, supplied for the prototype. Confirm permission or replace it with original photography before production use.
 
 Google rating and review count (4.8/5, 77 reviews) were verified on 23 December 2026. Update the two displayed counts together when refreshing the rating. Review excerpts are attributed to their Google authors; the links open the original review dialogue. The review figure is a snapshot, not a live feed.
+
+## Full prototype
+Main routes: /calibration/, /repairs/, /instruments/, /about/, /location/, /contact/, /terms/. All routes are static directory index pages and use relative URLs to work on GitHub Pages and within a subdirectory. Main site pages have a consistent header and footer. Contact and landing forms validate fields locally for demonstration; they neither send nor collect information. Existing service content has been adapted from the live site; terms are carried over as supplied, not legal advice or newly drafted policy. Confirm free quotes, pricing, service scope, current accreditations and image permissions before production.
+
+### Landing pages
+Four pages under /calibration/: pat-testers, multifunction-testers, same-day, instrument-calibration-essex. Each has identical content slots: targeted title, intro, single image, subheading, two short paragraphs, three service bullets, rating and the same focused enquiry form. The content model is saved in data/landing-pages.json for future CMS/template integration. It is a reference schema, not a live CMS; generated HTML is committed for static hosting. Footer links on the full site make the pages easy to find. Landers themselves have only a full-site navigation link and enquiry/call actions.

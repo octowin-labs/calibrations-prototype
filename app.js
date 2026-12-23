@@ -21,3 +21,12 @@ if (toggle && nav) {
     }
   });
 }
+
+/* Prototype enquiry forms deliberately send nothing. */
+document.querySelectorAll('[data-preview-form]').forEach(form => {
+  form.addEventListener('submit', event => event.preventDefault());
+  form.querySelector('[data-preview-submit]').addEventListener('click', () => {
+    if (!form.reportValidity()) return;
+    form.querySelector('.form-status').textContent = 'Thank you — this is a prototype, so no enquiry has been sent.';
+  });
+});
